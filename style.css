@@ -1,0 +1,183 @@
+/* General body styling */
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+   
+  background-image: url('C:\Users\acer\OneDrive - Chandigarh University\Desktop\UCI\uci-high-resolution-logo-black-on-transparent-background_final.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 32px; /* Corresponds to Tailwind's w-8 (8 * 4px = 32px) */
+  height: 32px; /* Corresponds to Tailwind's h-8 (8 * 4px = 32px) */
+}
+
+/* Why Choose Us section (yellow background) */
+.why-choose-us {
+    background-color: #f6f6f6;
+    padding: 4rem 10%;
+    color: #333; /* Default text color for this section */
+}
+
+.why-choose-us h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.why-choose-us p {
+    font-size: 1.5rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.reasons-container {
+    display: grid;
+    gap: 2rem;
+}
+
+.reason {
+    display: grid;
+    grid-template-columns: 1fr 1fr 3fr;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 2rem;
+}
+
+.reason-icon {
+    font-size: 1.5rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.reason-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.reason-description {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Testimonials section (dark background) */
+.testimonials {
+    background-color: #121212;
+    color: #fff; /* Default text color for this section */
+    padding: 4rem 10%;
+}
+
+.testimonials h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.testimonials h3 {
+    font-size: 1rem;
+    color: #aaa;
+    margin-bottom: 3rem;
+}
+
+.testimonials p {
+    font-size: 1.5rem;
+    color: #ddd;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.reviews-container {
+    display: grid;
+    gap: 2rem;
+}
+
+.review {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    align-items: center;
+    border-top: 1px solid #333;
+    padding-top: 2rem;
+}
+
+.customer-name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.review-text {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    .why-choose-us, .testimonials {
+        padding: 2rem 5%;
+    }
+
+    .why-choose-us h2, .testimonials h2 {
+        font-size: 2rem;
+    }
+
+    .why-choose-us p, .testimonials p {
+        font-size: 1.2rem;
+    }
+    
+    .reason {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .reason-icon {
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+
+    .review {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+
+
+/* whatsapp logo */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25D366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.whatsapp-icon {
+    width: 100%;
+    height: 100%;
+    /* You can adjust these to fit your logo */
+    padding: 10px; /* Optional: adds some spacing around the icon */
+    box-sizing: border-box;
+}
+
+
+
